@@ -12,10 +12,10 @@ import os
 ENTRY = (
     "0-2s: black, red 03:30, VO 'It broke at 3:30—did I lose $?' "
     "Loop=what broke. "
-    "CAP: word/word, Anton white, low; $+times ylw=proof. "
+    "CAP: w/w Anton wht low; $+time ylw=proof. "
     "MAP: 2-6 alarm 06:00, bal?; 6-18 02:00,03:30,05:00 1line; "
-    "18-24 break; 24-30 bal+Q tonight?→ep2. "
-    "TOOLS: Pika+CapCut caps, ElevenLabs, 1080x1920/30fps"
+    "18-24 03:30 tx reverted; 24-30 bal shown, Q tonight?→ep2. "
+    "TOOLS: Pika+CapCut, ElevenLabs, 1080x1920/30"
 )
 
 

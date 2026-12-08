@@ -24,8 +24,8 @@ plus the example application into terse notation:
   proof numbers.
 - **Retention map:** 2–6s alarm 06:00 with the balance hidden (re-hook 1);
   6–18s the agent's 02:00 / 03:30 / 05:00 actions, one line each;
-  18–24s the break (re-hook 2); 24–30s the balance revealed plus the
-  question "what tonight?", looping into episode 2 — the three locks
+  18–24s the 03:30 transaction reverted (re-hook 2); 24–30s the balance
+  shown plus the question "what tonight?", looping into episode 2 — the three locks
   carry across the series via the unanswered nightly question.
 - **Tool chain:** Pika (visuals) + CapCut captions/cut, ElevenLabs voice,
   1080x1920 at 30fps.
@@ -44,6 +44,10 @@ retention map still covers every beat the rules require, in order.
 - `python3 main.py` twice → byte-identical `/output/entry.txt`
   (deterministic; sha256 recorded in the build report).
 - Entry length 279 characters (gate: 1–280).
+- Revised 8 Dec ~20:45 WIB after liong review (PERLU PERBAIKAN): 18–24 now
+  names what broke (the 03:30 transaction reverted) and 24–30 now says the
+  balance is shown, linking the ending to the reveal; entry text otherwise
+  unchanged in meaning, still 279 characters.
 - Mock-judged with Gemini (gemini-3.5-flash-lite) head-to-head against
   the strongest visible live entries; see the build report for the
   verdict.
